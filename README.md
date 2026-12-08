@@ -3,7 +3,7 @@
 > A real-time ESP32-based embedded and IoT parking management prototype that automatically detects parking-slot occupancy using ultrasonic sensors, calculates available parking capacity, provides local visual/audio feedback, controls a capacity-based servo gate, and serves a live web dashboard.
    
 ---
-  
+     
 ## 👨‍💻 Author
 
 **Adarsh Srivastav**  
